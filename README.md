@@ -84,7 +84,7 @@ flowchart TD
 
 ## ⚡ 開啟充電 (start) 完整順序圖
 
-觸發開啟充電（無論是 HA【開始充電】按鈕或 `wincharge-cli start`）時，核心模組會依序完成 6 個步驟：
+執行 `wincharge-cli start` 時，核心模組會依序完成以下 6 個步驟；HA【開始充電】按鈕則會先執行活躍／殭屍訂單與充電樁可用性（`GET /api/chargers/CHARGER_ID`）雙重預檢，通過後再依序查詢帳號、卡片與發票設定並建立／啟動交易：
 
 ```mermaid
 sequenceDiagram
