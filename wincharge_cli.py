@@ -1,10 +1,4 @@
-# /// script
-# dependencies = [
-#   "requests>=2.28.0",
-# ]
-# ///
-
-"""WinCharge 充電樁 CLI 控制工具 (PEP 723)
+"""WinCharge 充電樁 CLI 控制工具
 
 單一真相來源 (Single Source of Truth):
 核心 API 邏輯與 CLI 介面統一維護於 custom_components/wincharge/wincharge_cli.py
