@@ -1,10 +1,4 @@
-# /// script
-# dependencies = [
-#   "requests>=2.28.0",
-# ]
-# ///
-
-"""WinCharge 充電樁 CLI 控制工具 (PEP 723) 與 HACS 核心模組
+"""WinCharge 充電樁 CLI 控制工具與 HACS 核心模組
 
 ⚠️ 免責聲明 (Disclaimer):
     本工具僅供個人技術測試、研究與學習使用。使用本工具進行任何 API 呼叫、充電作業衍生之費用、
@@ -914,7 +908,7 @@ def handle_history(client: WinChargeClient, args: argparse.Namespace):
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="WinCharge 充電樁 CLI 控制工具 (PEP 723)",
+        description="WinCharge 充電樁 CLI 控制工具",
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
 
